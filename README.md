@@ -25,6 +25,10 @@ Text-to-Speech (TTS) models for voiceovers.
 
 *   [Murf AI](https://murf.ai/) - Studio-quality voice generation with pitch control.
 
+## Social Media Publishing
+
+*   [Sofia](https://www.sofia-post.com/en) - Draft captions from photos and schedule posts via WhatsApp. The free plan includes four posts per network per month.
+
 ## 🧠 Research & Organization
 RAG-based agents and asset management.
 
